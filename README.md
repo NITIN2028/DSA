@@ -333,6 +333,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/NITIN2028/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/NITIN2028/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Backtracking
 |  |
