@@ -161,6 +161,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/NITIN2028/DSA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/NITIN2028/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/NITIN2028/DSA/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/NITIN2028/DSA/tree/master/0062-unique-paths) |
@@ -200,6 +201,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/NITIN2028/DSA/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/NITIN2028/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0509-fibonacci-number](https://github.com/NITIN2028/DSA/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/NITIN2028/DSA/tree/master/1922-count-good-numbers) |
@@ -334,6 +336,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/NITIN2028/DSA/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/NITIN2028/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/NITIN2028/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/NITIN2028/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
