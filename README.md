@@ -33,6 +33,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/NITIN2028/DSA/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0189-rotate-array](https://github.com/NITIN2028/DSA/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/NITIN2028/DSA/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/NITIN2028/DSA/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/NITIN2028/DSA/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/NITIN2028/DSA/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/NITIN2028/DSA/tree/master/0229-majority-element-ii) |
@@ -123,6 +124,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/NITIN2028/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/NITIN2028/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/NITIN2028/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/NITIN2028/DSA/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -151,6 +153,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/NITIN2028/DSA/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/NITIN2028/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/NITIN2028/DSA/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/NITIN2028/DSA/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -197,6 +200,7 @@
 | [0073-set-matrix-zeroes](https://github.com/NITIN2028/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/NITIN2028/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/NITIN2028/DSA/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/NITIN2028/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/NITIN2028/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/NITIN2028/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1463-cherry-pickup-ii](https://github.com/NITIN2028/DSA/tree/master/1463-cherry-pickup-ii) |
@@ -400,6 +404,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/NITIN2028/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
