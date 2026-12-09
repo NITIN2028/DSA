@@ -124,6 +124,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/NITIN2028/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/NITIN2028/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
 |  |
@@ -151,6 +152,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/NITIN2028/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0322-coin-change](https://github.com/NITIN2028/DSA/tree/master/0322-coin-change) |
+| [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Simulation
 |  |
@@ -395,4 +397,12 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/NITIN2028/DSA/tree/master/1143-longest-common-subsequence) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
