@@ -54,6 +54,7 @@
 | [0875-koko-eating-bananas](https://github.com/NITIN2028/DSA/tree/master/0875-koko-eating-bananas) |
 | [0931-minimum-falling-path-sum](https://github.com/NITIN2028/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/NITIN2028/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1020-number-of-enclaves](https://github.com/NITIN2028/DSA/tree/master/1020-number-of-enclaves) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/NITIN2028/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/NITIN2028/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1463-cherry-pickup-ii](https://github.com/NITIN2028/DSA/tree/master/1463-cherry-pickup-ii) |
@@ -130,6 +131,7 @@
 | [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/NITIN2028/DSA/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/NITIN2028/DSA/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -160,6 +162,7 @@
 | [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/NITIN2028/DSA/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/NITIN2028/DSA/tree/master/1020-number-of-enclaves) |
 ## Simulation
 |  |
 | ------- |
@@ -207,6 +210,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/NITIN2028/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/NITIN2028/DSA/tree/master/0733-flood-fill) |
 | [0931-minimum-falling-path-sum](https://github.com/NITIN2028/DSA/tree/master/0931-minimum-falling-path-sum) |
+| [1020-number-of-enclaves](https://github.com/NITIN2028/DSA/tree/master/1020-number-of-enclaves) |
 | [1463-cherry-pickup-ii](https://github.com/NITIN2028/DSA/tree/master/1463-cherry-pickup-ii) |
 ## Recursion
 |  |
@@ -410,6 +414,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/NITIN2028/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/NITIN2028/DSA/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
