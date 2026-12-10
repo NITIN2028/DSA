@@ -1,67 +1,64 @@
 
+
 class Solution {
-private:
-    void dfs(int row, int col, vector<vector<int>>& vis,
-             vector<vector<int>>& grid) {
-
-        int n = grid.size();
-        int m = grid[0].size();
-
-        vis[row][col] = 1;
-
-        int delrow[] = {-1, 0, 1, 0};
-        int delcol[] = {0, 1, 0, -1};
-
-        for (int i = 0; i < 4; i++) {
-
-            int nrow = row + delrow[i];
-            int ncol = col + delcol[i];
-
-            if (nrow >= 0 && nrow < n &&
-                ncol >= 0 && ncol < m &&
-                grid[nrow][ncol] == 1 &&
-                !vis[nrow][ncol]) {
-
-                dfs(nrow, ncol, vis, grid);
-            }
-        }
-    }
-
 public:
     int numEnclaves(vector<vector<int>>& grid) {
 
         int n = grid.size();
         int m = grid[0].size();
 
+        queue<pair<int,int>> q;
+
         vector<vector<int>> vis(n, vector<int>(m, 0));
 
-        // Step 1: First column and last column
-        for (int i = 0; i < n; i++) {
+        // Step 1: Push boundary 1s
+        for(int i = 0; i < n; i++) {
+            for(int j = 0; j < m; j++) {
 
-            if (grid[i][0] == 1 && !vis[i][0])
-                dfs(i, 0, vis, grid);
+                if(i == 0 || j == 0 || j == m-1 || i == n-1) {
 
-            if (grid[i][m-1] == 1 && !vis[i][m-1])
-                dfs(i, m-1, vis, grid);
+                    if(grid[i][j] == 1 && !vis[i][j]) {
+                        q.push({i,j});
+                        vis[i][j] = 1;
+                    }
+                }
+            }
         }
 
-        // Step 2: First row and last row
-        for (int j = 0; j < m; j++) {
+        int delrow[] = {-1, 0, 1, 0};
+        int delcol[] = {0, 1, 0, -1};
 
-            if (grid[0][j] == 1 && !vis[0][j])
-                dfs(0, j, vis, grid);
+        // Step 2: BFS
+        while(!q.empty()) {
 
-            if (grid[n-1][j] == 1 && !vis[n-1][j])
-                dfs(n-1, j, vis, grid);
+            int row = q.front().first;
+            int col = q.front().second;
+
+            q.pop();
+
+            for(int i = 0; i < 4; i++) {
+
+                int nrow = row + delrow[i];
+                int ncol = col + delcol[i];
+
+                if(nrow >= 0 && nrow < n &&
+                   ncol >= 0 && ncol < m &&
+                   grid[nrow][ncol] == 1 &&
+                   !vis[nrow][ncol]) {
+
+                    q.push({nrow, ncol});
+                    vis[nrow][ncol] = 1;
+                }
+            }
         }
 
-        // Step 3: Count unvisited land cells
+        // Step 3: Count unvisited land
         int counter = 0;
 
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
+        for(int i = 0; i < n; i++) {
+            for(int j = 0; j < m; j++) {
 
-                if (grid[i][j] == 1 && !vis[i][j]) {
+                if(grid[i][j] == 1 && !vis[i][j]) {
                     counter++;
                 }
             }
