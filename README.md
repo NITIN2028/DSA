@@ -46,6 +46,7 @@
 | [0485-max-consecutive-ones](https://github.com/NITIN2028/DSA/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/NITIN2028/DSA/tree/master/0494-target-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/NITIN2028/DSA/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/NITIN2028/DSA/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/NITIN2028/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/NITIN2028/DSA/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/NITIN2028/DSA/tree/master/0704-binary-search) |
@@ -88,6 +89,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/NITIN2028/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/NITIN2028/DSA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/NITIN2028/DSA/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/NITIN2028/DSA/tree/master/0542-01-matrix) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/NITIN2028/DSA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0931-minimum-falling-path-sum](https://github.com/NITIN2028/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1143-longest-common-subsequence](https://github.com/NITIN2028/DSA/tree/master/1143-longest-common-subsequence) |
@@ -160,6 +162,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/NITIN2028/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/NITIN2028/DSA/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/NITIN2028/DSA/tree/master/0322-coin-change) |
+| [0542-01-matrix](https://github.com/NITIN2028/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/NITIN2028/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/NITIN2028/DSA/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/NITIN2028/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -210,6 +213,7 @@
 | [0079-word-search](https://github.com/NITIN2028/DSA/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/NITIN2028/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/NITIN2028/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/NITIN2028/DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/NITIN2028/DSA/tree/master/0733-flood-fill) |
 | [0931-minimum-falling-path-sum](https://github.com/NITIN2028/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/NITIN2028/DSA/tree/master/0994-rotting-oranges) |
